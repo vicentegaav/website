@@ -26,9 +26,7 @@ day, times 100.
   newspapers devote twice their usual share of risk-related reporting to
   currency uncertainty.
 - **Levels are comparable within a country over time, not across countries.**
-- FXU is a share of risk-related reporting, not a count. The `n_articles`
-  column gives the number of risk-related articles behind each observation;
-  observations built from few articles are noisier.
+- FXU is a share of risk-related reporting, not a count.
 - **Days without risk-related articles are absent, not zero.** Weekly and monthly
   values average the available days.
 
@@ -49,9 +47,6 @@ Columns:
 | `date` | Day; Monday of the week; or first day of the month |
 | `country`, `currency` | Country name and ISO currency code |
 | `fxu` | The index (100 = country's 2010-2019 norm) |
-| `fxu_7day_mean` | Daily file only: average over the last seven days, for plotting; use `fxu` for analysis |
-| `n_articles` | Risk-related articles in the period |
-| `n_outlets` | Newspapers with at least one risk-related article that day (daily); the largest daily number in the period (weekly, monthly) |
 
 ## Coverage
 
