@@ -8,7 +8,7 @@
 <% if (item.note) { %><div class="paper-meta"><%= item.note %></div><% } %>
 <% if (item.award) { %><div class="paper-meta"><em><%= item.award %></em></div><% } %>
 <% if (item.presentations) { %><div class="paper-meta">Presentations: <%= item.presentations %></div><% } %>
-<% if (item.pdf || item.slides || item.data) { %><div class="paper-links"><% if (item.pdf) { %><a href="<%= item.pdf %>">PDF</a><% } %><% if (item.slides) { %><a href="<%= item.slides %>">Slides</a><% } %><% if (item.data) { %><a href="<%= item.data %>">Data</a><% } %></div><% } %>
+<% if (item.link || item.pdf || item.slides || item.data) { %><div class="paper-links"><% if (item.link) { %><a href="<%= item.link %>">Link</a><% } %><% if (item.pdf) { %><a href="<%= item.pdf %>">PDF</a><% } %><% if (item.slides) { %><a href="<%= item.slides %>">Slides</a><% } %><% if (item.data) { %><a href="<%= item.data %>">Data</a><% } %></div><% } %>
 <% if (item.abstract) { %><details><summary>Abstract</summary><p><%= item.abstract %></p></details><% } %>
 </div>
 </div>

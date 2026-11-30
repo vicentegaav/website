@@ -3,7 +3,7 @@ title: "Vicente Garcia Averell"
 page-layout: full
 ---
 
-I am a PhD candidate in Finance at [London Business School](https://www.london.edu), advised by Svetlana Bryzgalova. My research is in empirical asset pricing and international finance.
+I am a PhD candidate in Finance at [London Business School](https://www.london.edu), under the supervision of Svetlana Bryzgalova. My research is in empirical asset pricing and international finance.
 
 Over the past decade, I have worked at the European Central Bank, OpenAI and Banco de México, and as an advisor to the Mexican Minister of Finance.
 
