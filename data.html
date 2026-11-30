@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-679c43eda11487d6b2e951b22997072a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ea6f392ad4035eefbe0a094a5e59392c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -70,9 +70,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-summary','listing-paper','listing-updated','listing-version',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-summary','listing-paper','listing-updated','listing-version','listing-daily','listing-weekly','listing-monthly','listing-wide','listing-zip','listing-readme',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-summary","listing-paper","listing-updated","listing-version"],
+      searchColumns: ["listing-title","listing-summary","listing-paper","listing-updated","listing-version","listing-daily","listing-weekly","listing-monthly","listing-wide","listing-zip","listing-readme"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -197,19 +197,19 @@ window.Quarto = {
 <div class="list">
 <div class="dataset">
 <div class="paper-title">
-FXU: Exchange Rate Uncertainty Index
+FXU: Exchange Rate Uncertainty from Local Language News
 </div>
 <div class="paper-meta">
-Narrative-based index of exchange rate uncertainty. Placeholder description: coverage, frequency, and construction in one or two sentences.
+Daily, weekly, and monthly indices of exchange rate uncertainty for Argentina, Brazil, Chile, Colombia, Mexico, and Peru, from January 2004 to March 2026, built from local newspapers in Spanish and Portuguese.
 </div>
 <div class="paper-meta">
-Accompanies: <em>Measuring Exchange Rate Uncertainty: A Narrative Approach</em>
+Accompanies: <em>Measuring Exchange Rate Uncertainty from Local Language News</em>
 </div>
 <div class="paper-meta">
-Version v0.1 · Updated Month Year
+Version v1.0 · Updated November 2026
 </div>
 <div class="paper-links">
-<span class="paper-meta">Download links coming soon.</span>
+<a href="files/data/fxu/fxu_daily.csv">Daily (CSV)</a><a href="files/data/fxu/fxu_weekly.csv">Weekly (CSV)</a><a href="files/data/fxu/fxu_monthly.csv">Monthly (CSV)</a><a href="files/data/fxu/fxu_monthly_wide.csv">Monthly, one column per country (CSV)</a><a href="files/data/fxu_indices_v1.0.zip">All files (ZIP)</a><a href="files/data/fxu/README.md">README</a>
 </div>
 </div>
 </div>
