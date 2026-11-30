@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - fonts/*
+
+website:
+  title: "Vicente Garcia Averell"
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: data.qmd
+        text: Data
+      - href: experience.qmd
+        text: Experience
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+  page-footer:
+    center: |
+      Views expressed on this website are my own and do not necessarily reflect those of any institution with which I am or have been affiliated.
+  search: false
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    css: fonts.css
+    toc: false
+    # Asks search engines not to index the site. Delete this line at launch.
+    include-in-header:
+      text: '<meta name="robots" content="noindex, nofollow">'
+
+draft-mode: gone

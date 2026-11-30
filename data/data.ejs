@@ -1,0 +1,11 @@
+<div class="list">
+<% for (const item of items) { %>
+<div class="dataset">
+<div class="paper-title"><%= item.title %></div>
+<div class="paper-meta"><%= item.summary %></div>
+<% if (item.paper) { %><div class="paper-meta">Accompanies: <em><%= item.paper %></em></div><% } %>
+<div class="paper-meta">Version <%= item.version %> · Updated <%= item.updated %></div>
+<div class="paper-links"><% if (item.csv) { %><a href="<%= item.csv %>">CSV</a><% } %><% if (item.parquet) { %><a href="<%= item.parquet %>">Parquet</a><% } %><% if (item.codebook) { %><a href="<%= item.codebook %>">Codebook</a><% } %><% if (item.doi) { %><a href="<%= item.doi %>">DOI</a><% } %><% if (item.repo) { %><a href="<%= item.repo %>">GitHub</a><% } %><% if (!item.csv && !item.parquet) { %><span class="paper-meta">Download links coming soon.</span><% } %></div>
+</div>
+<% } %>
+</div>

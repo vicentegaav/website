@@ -1,0 +1,37 @@
+---
+title: "Research"
+listing:
+  - id: papers
+    contents: research/papers.yml
+    template: research/paper.ejs
+    include:
+      status: "working-paper"
+    sort: false
+  - id: wip
+    contents: research/papers.yml
+    template: research/paper.ejs
+    include:
+      status: "work-in-progress"
+    sort: false
+  - id: cases
+    contents: research/papers.yml
+    template: research/paper.ejs
+    include:
+      status: "case-study"
+    sort: false
+---
+
+## Working Papers
+
+::: {#papers}
+:::
+
+## Work in Progress
+
+::: {#wip}
+:::
+
+## Teaching Case Study
+
+::: {#cases}
+:::

@@ -1,0 +1,11 @@
+- title: "FXU: Exchange Rate Uncertainty Index"
+  summary: "Narrative-based index of exchange rate uncertainty. Placeholder description: coverage, frequency, and construction in one or two sentences."
+  paper: "Measuring Exchange Rate Uncertainty: A Narrative Approach"
+  updated: "Month Year"
+  version: "v0.1"
+  # Add links once the files exist, e.g.:
+  # csv: files/data/fxu.csv
+  # parquet: files/data/fxu.parquet
+  # doi: https://doi.org/...
+  # codebook: files/data/fxu_codebook.pdf
+  # repo: https://github.com/USERNAME/fxu

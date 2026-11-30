@@ -1,0 +1,16 @@
+<div class="list">
+<% for (const item of items) { %>
+<div class="paper">
+<% if (item.thumb) { %><div class="paper-thumb"><img src="<%= item.thumb %>" alt=""></div><% } %>
+<div class="paper-body">
+<div class="paper-title"><%= item.title %></div>
+<% if (item.authors) { %><div class="paper-meta">with <%= item.authors %></div><% } %>
+<% if (item.note) { %><div class="paper-meta"><%= item.note %></div><% } %>
+<% if (item.award) { %><div class="paper-meta"><em><%= item.award %></em></div><% } %>
+<% if (item.presentations) { %><div class="paper-meta">Presentations: <%= item.presentations %></div><% } %>
+<% if (item.pdf || item.slides || item.data) { %><div class="paper-links"><% if (item.pdf) { %><a href="<%= item.pdf %>">PDF</a><% } %><% if (item.slides) { %><a href="<%= item.slides %>">Slides</a><% } %><% if (item.data) { %><a href="<%= item.data %>">Data</a><% } %></div><% } %>
+<% if (item.abstract) { %><details><summary>Abstract</summary><p><%= item.abstract %></p></details><% } %>
+</div>
+</div>
+<% } %>
+</div>

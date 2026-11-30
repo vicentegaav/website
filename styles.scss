@@ -1,0 +1,60 @@
+/*-- scss:defaults --*/
+// London Business School palette (approximate: adjust the two hex values below)
+$lbs-blue: #1E2D4F;
+$lbs-red:  #8A2F37;
+
+$primary: $lbs-blue;
+$link-color: $lbs-blue;
+$link-hover-color: $lbs-red;
+$body-color: #1A1A1A;
+$headings-color: $lbs-blue;
+
+// FONT SWITCH: change $font-body to $font-palatino to go back to the old look.
+$font-source-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+$font-palatino: "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", P052, "TeX Gyre Pagella", serif;
+$font-body: $font-source-serif;
+
+$font-family-sans-serif: $font-body;
+$font-family-base: $font-body;
+$headings-font-family: $font-body;
+$font-size-root: 18px;
+
+$navbar-bg: $lbs-blue;
+$navbar-fg: #FFFFFF;
+$navbar-hover-color: #FFFFFF;
+
+/*-- scss:rules --*/
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "kern", "liga";
+}
+
+h1, h2, h3 { font-weight: 700; letter-spacing: 0.01em; }
+h2 {
+  border-bottom: 2px solid $lbs-red;
+  padding-bottom: 0.2em;
+  margin-top: 2rem;
+}
+
+.navbar .nav-link, .navbar-brand { color: #fff !important; font-weight: 600; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: #fff !important; border-bottom: 2px solid $lbs-red; }
+
+a { text-decoration: none; border-bottom: 1px solid rgba($lbs-red, 0.4); }
+a:hover { border-bottom-color: $lbs-red; }
+.navbar a, .btn { border-bottom: none; }
+.btn-primary { background-color: $lbs-blue; border-color: $lbs-blue; }
+.btn-primary:hover { background-color: $lbs-red; border-color: $lbs-red; }
+
+.paper { display: flex; gap: 1.2rem; align-items: flex-start; margin-bottom: 1.6rem; }
+.paper-thumb { flex: 0 0 120px; }
+.paper-thumb img { width: 120px; height: 90px; object-fit: cover; border: 1px solid #D5D9E0; border-radius: 2px; }
+.paper-body { flex: 1; }
+.paper-title { font-weight: 700; color: $lbs-blue; }
+.paper-meta { color: #4D5660; font-size: 0.9rem; }
+.paper-links a { margin-right: 0.8rem; font-size: 0.9rem; }
+details summary { cursor: pointer; color: $lbs-red; font-size: 0.9rem; }
+.nav-footer { font-size: 0.8rem; color: #4D5660; border-top: 1px solid #ddd; }
+
+.dataset { margin-bottom: 1.6rem; }

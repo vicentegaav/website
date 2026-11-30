@@ -1,0 +1,35 @@
+- title: "Measuring Exchange Rate Uncertainty: A Narrative Approach"
+  status: working-paper
+  thumb: images/papers/fxu.png
+  presentations: "ECB DG-I/IPA Seminar, LSE Workshop in Empirical Asset Pricing, LBS PhD Seminar"
+  abstract: "Placeholder abstract."
+
+- title: "The Cost of Implicit Backing: Sovereign Support and Mexico's PEMEX Fiscal Contingent Liability"
+  status: working-paper
+  thumb: images/papers/implicit-backing.png
+  award: "First place, IMEF-EY International Financial Research Award (2026), Macrofinance and Government Category"
+  abstract: "Placeholder abstract."
+
+- title: "Risk Management and Derivatives Losses"
+  status: working-paper
+  thumb: images/papers/rdd-risk.png
+  authors: "Hillary Stein, Gabriel Levin Konigsberg, and Calixto Lopez"
+  note: "Boston Fed Working Paper, 2023"
+  abstract: "Placeholder abstract."
+  pdf: https://www.bostonfed.org/-/media/Documents/Workingpapers/PDF/2023/wp2308.pdf
+
+- title: "Agent-Based Trading and Price Discovery"
+  status: work-in-progress
+  thumb: images/papers/agent-trading.png
+  authors: "Svetlana Bryzgalova and Igor Kuznetsov"
+
+- title: "Geopolitical Risk and Cross-Border Lending"
+  status: work-in-progress
+  thumb: images/papers/geopolitical-lending.png
+  presentations: "Deutsche Bundesbank-SAFE Frankfurt Summer School, LBS PhD Seminar"
+  abstract: "Placeholder abstract."
+- title: "How we tried (and failed) to launch a US Equity L/S strategy"
+  status: case-study
+  thumb: images/papers/placeholder.svg
+  authors: "Stan Beckers and Drago Indjic"
+  note: "London Business School Case Study, forthcoming"

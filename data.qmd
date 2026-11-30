@@ -1,0 +1,13 @@
+---
+title: "Data"
+listing:
+  - id: datasets
+    contents: data/data.yml
+    template: data/data.ejs
+    sort: false
+---
+
+Datasets from my research are available below. Please cite the accompanying paper if you use them.
+
+::: {#datasets}
+:::

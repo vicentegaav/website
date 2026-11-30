@@ -1,0 +1,7 @@
+_site/
+.quarto/
+/.luarc.json
+*.aux
+*.log
+/.quarto/
+**/*.quarto_ipynb
