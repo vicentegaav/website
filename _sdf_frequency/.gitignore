@@ -1,0 +1,6 @@
+data/raw/*.csv
+!data/raw/cluster_labels.csv
+results/*.pkl
+results/*.log
+__pycache__/
+.pytest_cache/
